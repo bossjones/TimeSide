@@ -56,7 +56,7 @@ setup(
         'simplejson',
         'scipy',
         'matplotlib',
-        'django==1.6.8',
+        'django==5.2.20',
         'django-extensions',
         'djangorestframework',
         'south',
